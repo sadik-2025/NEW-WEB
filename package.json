@@ -1,0 +1,14 @@
+{
+  "name": "saw-platform",
+  "version": "1.0.0",
+  "description": "Somali Academic World - Global Diaspora Ecosystem",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx browser-sync start --server --files \"index.html\"",
+    "dev": "npx browser-sync start --server --files \"index.html\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "browser-sync": "^3.0.2"
+  }
+}
